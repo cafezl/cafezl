@@ -23,9 +23,9 @@ Os quatro GIFs do topo do perfil são a faixa de personagens. Aqui está a cole�
 
 Origens: [Anime na praça de alimentação](https://www.pinterest.com/pin/814940495122335976/), [Anime e carro em um campo](https://www.pinterest.com/pin/814940495122335966/), [Fanart de um casal de anime](https://www.pinterest.com/pin/814940495122335947/), [Hello Kitty e Spider-Man](https://www.pinterest.com/pin/814940495122335893/), [Cena de Chaves](https://www.pinterest.com/pin/814940495122335854/).
 
-## Acervo revisado
+## Acervo
 
-<details><summary>Abrir as 174 imagens selecionadas do RAR</summary>
+<details><summary>Abrir as 644 imagens do acervo</summary>
 
 <p align="center">
   <a href="./acervo/acervo-001.jpg"><img loading="lazy" src="./acervo/acervo-001.jpg" width="112" alt="Imagem do acervo 001" /></a>
@@ -267,14 +267,7 @@ Origens: [Anime na praça de alimentação](https://www.pinterest.com/pin/814940
   <a href="./acervo/acervo-175.jpg"><img loading="lazy" src="./acervo/acervo-175.jpg" width="112" alt="Imagem do acervo 175" /></a>
 </p>
 
-</details>
 
-A coleção reúne 174 imagens selecionadas do RAR e 5 Pins públicos. Itens com pessoas/dados pessoais, conversas, locais identificáveis ou conteúdo que não dava para verificar ficaram de fora.
-
-
-## Coleção adicionada em 15 de outubro de 2026
-
-<details><summary>Abrir as 471 imagens adicionadas do ZIP</summary>
 
 <p align="center">
   <a href="./acervo/acervo-176.jpg"><img loading="lazy" src="./acervo/acervo-176.jpg" width="112" alt="Imagem do acervo 176" /></a>
@@ -925,7 +918,6 @@ A coleção reúne 174 imagens selecionadas do RAR e 5 Pins públicos. Itens com
 
 </details>
 
-Imagem em formato HEIC: [acervo-611.heic](./acervo/acervo-611.heic)
 
 ## Vídeos adicionados
 
@@ -953,7 +945,3 @@ Imagem em formato HEIC: [acervo-611.heic](./acervo/acervo-611.heic)
 - [video-020.mp4](./videos/video-020.mp4)
 
 </details>
-
-## Arquivo adicional
-
-- [arquivo-001.lnk](./extras/arquivo-001.lnk)

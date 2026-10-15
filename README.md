@@ -1,7 +1,7 @@
 <div align="center">
   <h1>☕ Olá, eu sou o Café!</h1>
   <p>Estudante de programação, aprendendo na prática e criando projetos.</p>
-  <p>🖼️ <a href="./assets/galeria/README.md">Ver a galeria: 650 imagens, 20 vídeos e 1 arquivo</a></p>
+  <p>🖼️ <a href="./assets/galeria/README.md">Ver a galeria: 649 imagens e 20 vídeos</a></p>
 </div>
 
 <div align="center">
@@ -38,7 +38,7 @@
 
 ## Galeria
 
-Animes, personagens, jogos, desenhos e a coleção completa enviada: [abrir a galeria com 650 imagens, 20 vídeos e 1 arquivo](./assets/galeria/README.md).
+Animes, personagens, jogos, desenhos e a coleção completa enviada: [abrir a galeria com 649 imagens e 20 vídeos](./assets/galeria/README.md).
 
 <div align="center">
   <sub>Feito com café ☕ e curiosidade.</sub>
