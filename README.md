@@ -1,7 +1,7 @@
 <div align="center">
   <h1>☕ Olá, eu sou o Café!</h1>
   <p>Estudante de programação, aprendendo na prática e criando projetos.</p>
-  <p>🖼️ <a href="./assets/galeria/README.md">Ver a galeria: 174 imagens do RAR + 5 Pins</a></p>
+  <p>🖼️ <a href="./assets/galeria/README.md">Ver a galeria: 650 imagens, 20 vídeos e 1 arquivo</a></p>
 </div>
 
 <div align="center">
@@ -38,7 +38,7 @@
 
 ## Galeria
 
-Animes, personagens, jogos e desenhos que curto: [abrir a galeria com 174 imagens do RAR + 5 Pins](./assets/galeria/README.md).
+Animes, personagens, jogos, desenhos e a coleção completa enviada: [abrir a galeria com 650 imagens, 20 vídeos e 1 arquivo](./assets/galeria/README.md).
 
 <div align="center">
   <sub>Feito com café ☕ e curiosidade.</sub>
